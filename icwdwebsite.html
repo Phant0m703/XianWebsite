@@ -24,6 +24,8 @@
       font-family: "Caudex", serif;
       overflow: hidden;
       text-align: left;
+       position: relative;
+  min-height: 100vh;
     }
 
 .background-video {
@@ -33,26 +35,19 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  z-index: 0;
-  pointer-events: none;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.5);
   z-index: -1;
+  pointer-events: none;
+    background: rgba(0, 0, 0, 0.5);
 }
    
 
     header {
-      position: fixed;
+      position: relative;
       top: 0;
       width: 100%;
       padding: 20px;
       transition: 0.3s ease; 
-      z-index: 2;
+      z-index: 1;
     }
 
     .logo {
@@ -61,10 +56,11 @@ body::before {
 }
 
 .portrait {
-border-radius: 40%;
+border-radius: 100%;
   height: 200px;
   width: auto;
   box-shadow: 0 0 5px white, 0 0 20px white;
+   position: absolute;
 }
 
 
@@ -92,7 +88,7 @@ border-radius: 40%;
 <body>
 
    <video class="background-video" autoplay muted loop playsinline>
-    <source src="mainbg1.mp4" type="video/mp4">
+    <source src="mainbg.mp4" type="video/mp4">
   </video>
 
   <header>
@@ -109,12 +105,14 @@ border-radius: 40%;
     </nav>
   </header>
 
-  <main>
-    <section id="about">
+      <section id="about">
       <img src="mainselfpic.png" alt="My Self-Portrait" class="portrait">
       <h1>Xian Lalimarmo</h1>
       <p>Developer. Creative. Music Gatekeeper.</p>
     </section>
+
+  <main>
+
 
   </main>
 </body>

@@ -3,117 +3,283 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website | Xian Lalimarmo</title>
+
+  <title>Xian Lalimarmo</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caudex&display=swap" rel="stylesheet">
 
-  <style>
-    * {
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+  <link
+    href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap"
+    rel="stylesheet"
+  >
 
-    body {
-      margin: 0;
-      background-image: url('mainbg2.png');
-      background-color: black;
-      background-size: cover;
-      color: white;
-      font-family: "Caudex", serif;
-      overflow: hidden;
-      text-align: left;
-       position: relative;
-  min-height: 100vh;
-    }
-
-.background-video {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: -1;
-  pointer-events: none;
-    background: rgba(0, 0, 0, 0.5);
-}
-   
-
-    header {
-      position: relative;
-      top: 0;
-      width: 100%;
-      padding: 20px;
-      transition: 0.3s ease; 
-      z-index: 1;
-    }
-
-    .logo {
-  height: 30px;
-  width: auto;  
-}
-
-.portrait {
-border-radius: 100%;
-  height: 200px;
-  width: auto;
-  box-shadow: 0 0 5px white, 0 0 20px white;
-   position: absolute;
-}
-
-
-    nav a {
-      color: white;
-      margin: 0 15px;
-      text-decoration: none;
-    }
-
-    nav a:hover {
-      text-shadow: 0 0 5px white, 0 0 20px white;
-    }
-
-    section {
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-   <video class="background-video" autoplay muted loop playsinline>
-    <source src="mainbg.mp4" type="video/mp4">
-  </video>
+  <header class="navbar">
+    <a href="#home" class="logo">XIAN LALIMARMO</a>
 
-  <header>
     <nav>
-  
-      <a href="#home">
-           <img src="logo.png" alt="Site Logo" class="logo">
-      </a>
-      <a href="#home">Home</a>
-      <a href="#about">About Me</a>
-      <a href="#skills">Skills</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#contact">Contact</a>
+      <a href="#about">ABOUT ME</a>
+      <a href="#certifications">CERTIFICATIONS</a>
+      <a href="#contact">CONTACT</a>
     </nav>
   </header>
 
-      <section id="about">
-      <img src="mainselfpic.png" alt="My Self-Portrait" class="portrait">
-      <h1>Xian Lalimarmo</h1>
-      <p>Developer. Creative. Music Gatekeeper.</p>
-    </section>
-
   <main>
 
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+
+      <h1 class="hero-quote">
+        “Developing, one line of code<br>
+        at a time”
+      </h1>
+
+      <div class="hero-image">
+        <img
+          src="homeimage.png"
+          alt="Dark bar interior"
+        >
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="about-section">
+
+      <h2>about me.</h2>
+
+      <div class="about-layout">
+
+        <div class="about-image">
+          <img
+            src="profile.png"
+            alt="Photo of Xian Lalimarmo"
+          >
+        </div>
+
+        <div class="about-content">
+
+          <p class="introduction">
+            Hi! I'm <strong>Xian Benedict G. Lalimarmo!</strong>
+          </p>
+
+          <p>
+            A Computer Science student who believes in embracing
+            <strong>creativity and ingenuity.</strong>
+          </p>
+
+          <div class="about-boxes">
+
+            <details>
+              <summary>Hobbies</summary>
+
+              <div class="dropdown-content">
+                <p>
+                  On my free time I love to play games, play my guitar and hang out with my friends!
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>Interests</summary>
+
+              <div class="dropdown-content">
+                <p>
+                  I enjoy consuming movies, comics, anime, and every piece of merch related to BECK: Mongolian Chop Squad!
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>Life Motto</summary>
+
+              <div class="dropdown-content">
+                <p>
+                  “In The End, The Love you take, is equal to The Love...you Make!" - The Beatles
+                </p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications" class="certifications-section">
+
+      <div class="education-column">
+
+        <h2>education:</h2>
+
+        <div class="education-item">
+          <img src="school3.png" alt="CIIT College logo">
+
+          <div>
+            <h3>College:</h3>
+
+            <p>
+              CIIT College of Innovation and Integrated Technology
+              (Bachelor of Science in Computer Science with
+              Specialization in Artificial Intelligence and Cloud Computing)
+            </p>
+          </div>
+        </div>
+
+        <div class="education-line"></div>
+
+        <div class="education-item">
+          <img src="school2.png" alt="Senior High School logo">
+
+          <div>
+            <h3>SHS:</h3>
+
+            <p>
+              PSU-LSHS (With Honors)
+            </p>
+          </div>
+        </div>
+
+        <div class="education-line"></div>
+
+        <div class="education-item">
+          <img src="school1.png" alt="Junior High School logo">
+
+          <div>
+            <h3>JHS:</h3>
+
+            <p>
+              LSVMS (With Honors)
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="skills-column">
+
+        <h2>skills:</h2>
+
+        <div class="skills-grid">
+
+          <div class="skill">
+            <img src="js.png" alt="JavaScript">
+            <p>JavaScript</p>
+          </div>
+
+          <div class="skill">
+            <img src="cplus.png" alt="C++">
+            <p>C++</p>
+          </div>
+
+          <div class="skill">
+            <img src="css.png" alt="CSS">
+            <p>CSS</p>
+          </div>
+
+          <div class="skill">
+            <img src="html.png" alt="HTML">
+            <p>HTML</p>
+          </div>
+
+          <div class="skill">
+            <img src="sql.png" alt="SQL">
+            <p>SQL</p>
+          </div>
+
+        </div>
+      </div>
+
+      <h1 class="certifications-title">
+        certifications.
+      </h1>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+
+      <div class="contact-message">
+
+        <h2>
+          Thank you for viewing my website!
+        </h2>
+
+        <img
+          src="skull.png"
+          alt="Skull logo"
+          class="skull-logo"
+        >
+
+      </div>
+
+      <div class="contact-content">
+
+        <h1>contacts.</h1>
+
+        <div class="contact-icons">
+
+          <a
+            href="https://github.com/Phant0m703"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="github.png" alt="GitHub">
+          </a>
+
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=xian.lalimarmo@ciit.edu.ph"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="mail.png" alt="Email">
+          </a>
+
+          <a
+            href="https://web.facebook.com/xian.lalimarmo"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="facebook.png" alt="Facebook">
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/xian-benedict-lalimarmo-0a835a453/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="linkedin.png" alt="LinkedIn">
+          </a>
+
+        </div>
+      </div>
+
+    </section>
 
   </main>
+
+
+  <a
+    href="#home"
+    class="home-button"
+    aria-label="Return to home"
+  >
+    ↑
+  </a>
+
+
+  <p class="footer-watermark">
+    © 2026 Xian Benedict G. Lalimarmo. All rights reserved.
+  </p>
+
 </body>
 </html>
